@@ -5,8 +5,12 @@
   var CV_B64 = '__CVPDF__';
   var EMAIL = 'alasalem0@gmail.com', PHONE = '+216 23485998';
   var GITHUB = 'https://github.com/alasalem1';
+  var LINKEDIN = 'https://www.linkedin.com/in/ala-salem-a17098399';
   var REPO_AUTODIAG = 'https://github.com/alasalem1/auto-diag-linux';
   var REPO_PLATFORM = 'https://github.com/alasalem1/techleef-embedded-linux';
+  var REPO_SENTINEL = 'https://github.com/alasalem1/industrial-edge-gateway';
+  var REPO_F1 = 'https://github.com/alasalem1/f1-digital-racing-cluster';
+  var REPO_AUTOSIM = 'https://github.com/alasalem1/AutoSim-Studio';
   var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   function seenIntro() { try { return sessionStorage.getItem('as-intro') === '1'; } catch (e) { return false; } }
@@ -80,7 +84,7 @@
         </nav>
         <div className="social">
           <a className="icon-btn" href={GITHUB} target="_blank" rel="noopener" aria-label="GitHub"><Ico n="branch"/></a>
-          <a className="icon-btn" href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><Ico n="in"/></a>
+          <a className="icon-btn" href={LINKEDIN} target="_blank" rel="noopener" aria-label="LinkedIn"><Ico n="in"/></a>
           <button className="search-btn" type="button" aria-label="Open command menu" onClick={function () { window.dispatchEvent(new Event('as-palette')); }}><Ico n="search"/><span>Search</span><kbd>Ctrl K</kbd></button>
           <button className="icon-btn" id="themeBtn" type="button" aria-label="Toggle dark mode" onClick={toggle}><Ico n="moon" cls="moon"/><Ico n="sun" cls="sun"/></button>
         </div>
@@ -168,13 +172,13 @@
           <span className="badge in" style={{ '--d': 0 }}><i></i>Open to new opportunities</span>
           <h1 className="in" style={{ '--d': 1 }}>Building the Next Generation of <em>Embedded Systems.<svg viewBox="0 0 200 12" preserveAspectRatio="none" aria-hidden="true"><path d="M2 9 C60 2 130 2 198 5"/></svg></em></h1>
           <div className="in" style={{ '--d': 2 }}><Term/></div>
-          <p className="lead in" style={{ '--d': 3 }}>I'm <b>Ala Salem</b>, a junior Embedded Linux / Yocto developer and embedded systems graduate from ISIMG Gabès. I build custom Linux images, work close to the kernel and care about secure, reliable updates.</p>
+          <p className="lead in" style={{ '--d': 3 }}>I'm <b>Ala Salem</b>, a junior Embedded Linux / Yocto developer, embedded systems graduate from ISIMG Gabès, and currently an engineering student at Polytechnique Sousse. I build custom Linux images, work close to the kernel and care about secure, reliable updates.</p>
           <div className="cta in" style={{ '--d': 4 }}>
             <a className="btn primary" href="#projects"><Ico n="code"/>Explore My Projects<Ico n="arrow"/></a>
             <button className="btn ghost" type="button" onClick={downloadCV}><Ico n="download"/>Download CV</button>
           </div>
           <div className="stats in" style={{ '--d': 5 }}>
-            <div className="stat"><Ico n="briefcase"/><div><b>2</b><span>GitHub Projects</span></div></div>
+            <div className="stat"><Ico n="briefcase"/><div><b>5</b><span>GitHub Projects</span></div></div>
             <div className="stat"><Ico n="code"/><div><b>Yocto</b><span>& Linux</span></div></div>
             <div className="stat"><Ico n="bolt"/><div><b>2</b><span>Internships</span></div></div>
           </div>
@@ -220,6 +224,9 @@
   /* ---------- projects ---------- */
   var carArt = '<svg viewBox="0 0 400 170" preserveAspectRatio="xMidYMid meet"><g fill="none" stroke="#7fb8ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path class="car" d="M110 112c0-8 6-12 16-14l24-20c8-6 18-8 30-8h46c14 0 24 4 34 14l24 12c10 3 14 8 14 16v6H110z" fill="#1a56d6" fill-opacity=".25"/><path class="car" d="M160 78l-12 20h60V70M214 70v28h72l-20-16c-8-6-16-12-26-12z" opacity=".7"/><circle cx="158" cy="118" r="12" fill="#0a1a48"/><circle cx="272" cy="118" r="12" fill="#0a1a48"/></g><path d="M20 150h360" stroke="#2f7bff" stroke-opacity=".55" stroke-dasharray="3 6"/><g fill="#bcd6ff"><rect class="pkt" x="30" y="146" width="14" height="8" rx="2"/><rect class="pkt" style="animation-delay:-1.1s" x="30" y="146" width="14" height="8" rx="2"/><rect class="pkt" style="animation-delay:-2.2s" x="30" y="146" width="14" height="8" rx="2"/></g><text x="24" y="30" fill="#8fb2f5" font-family="JetBrains Mono, monospace" font-size="11">CAN · ISO-TP · UDS</text></svg>';
   var layerArt = '<svg viewBox="0 0 400 170" preserveAspectRatio="xMidYMid meet"><g fill="#1a56d6" fill-opacity=".32" stroke="#8fc0ff" stroke-width="2" stroke-linejoin="round"><g class="lay"><path d="M200 112l70-30-70-30-70 30z" fill-opacity=".18"/></g><g class="lay"><path d="M200 96l70-30-70-30-70 30z" fill-opacity=".3"/></g><g class="lay"><path d="M200 80l70-30-70-30-70 30z" fill-opacity=".5"/></g></g><g fill="#bcd6ff" font-family="JetBrains Mono, monospace" font-size="11"><text x="24" y="30">meta-bsp</text><text x="24" y="148">meta-distro</text><text x="300" y="30">kas · docker</text></g></svg>';
+  var sentinelArt = '<div class="stage3d"><div class="grid3d"></div><span class="cap3d">YOCTO · MODBUS TCP · EDGE AI</span><div class="scene3d"><div class="s3d-rig"><div class="layer3d s3d-base"><svg viewBox="0 0 280 98" width="100%" height="100%"><g fill="none" stroke-linecap="round"><rect x="16" y="20" width="66" height="58" rx="8" fill="#1a56d6" fill-opacity=".28" stroke="#7fb8ff" stroke-width="1.8"/><path d="M28 38h40M28 50h28M28 62h34" stroke="#9cc8ff" stroke-width="1.8"/><path d="M82 49h48" stroke="#2f7bff" stroke-width="2" stroke-dasharray="4 4"/></g></svg></div><div class="layer3d s3d-wave"><svg viewBox="0 0 292 104" width="100%" height="100%"><path class="s3d-pulse" d="M84 54h28l11-24 14 44 15-32 10 12h36" fill="none" stroke="#4fd08a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="layer3d s3d-holo"><b><i></i>AI OK</b><small>SCORE 0.04</small><small>MODBUS TCP</small></div></div></div></div>';
+  var f1Art = '<div class="stage3d"><div class="grid3d"></div><span class="cap3d">SOCKETCAN · QT/QML · VCAN0</span><div class="scene3d"><div class="f1-rig"><div class="layer3d f1-pod l"><span></span></div><div class="layer3d f1-dial"><svg viewBox="0 0 170 110" width="100%" height="100%"><g fill="none" stroke-linecap="round"><path d="M26 84a59 59 0 1 1 118 0" stroke="#2f7bff" stroke-opacity=".4" stroke-width="7"/><path d="M26 84a59 59 0 0 1 92-48" stroke="#4fd08a" stroke-width="7"/><path d="M118 36a59 59 0 0 1 26 48" stroke="#ff5f57" stroke-width="7"/><g class="f1-led"><circle cx="67" cy="20" r="2.5" fill="#4fd08a"/><circle cx="79" cy="18" r="2.5" fill="#4fd08a"/><circle cx="91" cy="18" r="2.5" fill="#ff5f57"/><circle cx="103" cy="20" r="2.5" fill="#ff5f57"/></g><line class="f1-needle" x1="85" y1="78" x2="85" y2="30" stroke="#e8f0ff" stroke-width="2.8"/><circle cx="85" cy="78" r="5" fill="#bcd6ff"/></g><text x="85" y="64" text-anchor="middle" fill="#ffffff" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="16">12,400</text><text x="85" y="100" text-anchor="middle" fill="#8fb2f5" font-family="JetBrains Mono, monospace" font-size="9.5">GEAR 6 · 298 KM/H</text></svg></div><div class="layer3d f1-pod r"><span></span></div></div></div></div>';
+  var autosimArt = '<div class="stage3d"><div class="grid3d"></div><span class="cap3d">C++17 · QT QUICK 3D · VIRTUAL ECU</span><div class="scene3d"><div class="as-rig"><div class="layer3d as-ecu e1">ECM</div><div class="layer3d as-ecu e2">ABS</div><div class="layer3d as-car"><svg viewBox="0 0 210 96" width="100%" height="100%"><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M44 58l20-26h66l22 26 18 8v14H26V66z" fill="#1a56d6" fill-opacity=".28" stroke="#8fc0ff" stroke-width="1.9"/><path d="M64 32l-8 26M130 32l8 26M36 58h130" stroke="#7fb8ff" stroke-width="1.4" stroke-opacity=".75"/><path d="M0 16h34l10 18M0 64h28M210 16h-34l-10 18M210 64h-28" stroke="#2f7bff" stroke-width="1.6" stroke-dasharray="4 4"/><g class="as-wheel"><circle cx="62" cy="80" r="10" fill="#0a1a48" stroke="#8fc0ff" stroke-width="2"/><path d="M62 72v16M54 80h16" stroke="#7fb8ff" stroke-width="1.4"/></g><g class="as-wheel"><circle cx="144" cy="80" r="10" fill="#0a1a48" stroke="#8fc0ff" stroke-width="2"/><path d="M144 72v16M136 80h16" stroke="#7fb8ff" stroke-width="1.4"/></g></g></svg></div><div class="layer3d as-ecu e3">TCM</div><div class="layer3d as-ecu e4">BCM</div></div></div></div>';
 
   function Tilt(p) {
     var ref = useRef(null);
@@ -246,6 +253,24 @@
       ['i-whale', 'Docker environment', 'Same toolchain on every machine'],
       ['i-hammer', 'BitBake', 'BSP, distro and platform layers on Scarthgap'],
       ['i-box', 'Reproducible image', 'Any machine produces the same output']
+    ],
+    sentinel: [
+      ['i-chip', 'Telemetry & Modbus TCP', 'C acquisition layer gathers industrial sensor metrics'],
+      ['i-code', 'Native C++ AI Engine', 'Rule diagnostics and Isolation Forest anomaly scoring'],
+      ['i-layers', 'Qt 6 / QML Dashboard', 'Real-time operations monitor with live anomaly alerts'],
+      ['i-box', 'Yocto Scarthgap & KAS', 'Custom OE-Core Linux gateway image for QEMU x86-64']
+    ],
+    f1: [
+      ['i-bolt', 'Telemetry Simulator', 'C++ simulator emits live RPM, gear, ERS and temps'],
+      ['i-bus', 'Linux SocketCAN (vcan0)', 'Streams real-time automotive CAN frames'],
+      ['i-code', 'C++ Cluster Backend', 'Parses CAN telemetry and tracks shift indicators'],
+      ['i-layers', 'Qt 6 / QML Cockpit', 'Digital F1 racing cluster running on Embedded Linux']
+    ],
+    autosim: [
+      ['i-chip', 'Modular Virtual ECUs', 'Independent ECM, TCM, ABS and BCM modules in C++17'],
+      ['i-bus', 'Virtual CAN Network', 'Deterministic frame routing and bus monitoring'],
+      ['i-code', 'Vehicle Systems Logic', 'Powertrain, braking, ABS and lighting simulation'],
+      ['i-layers', 'Qt Quick 3D Studio', 'Interactive 3D vehicle environment and cockpit UI']
     ]
   };
   function Arch(p) {
@@ -276,6 +301,60 @@
         <a className="more" href={GITHUB} target="_blank" rel="noopener">View All Projects<Ico n="arrow"/></a>
       </div>
       <div className="projects">
+        <Tilt>
+          <div className="thumb" dangerouslySetInnerHTML={{ __html: sentinelArt + '<span class="lbl">Embedded Linux / Yocto</span>' }}></div>
+          <div className="card-body">
+            <h3>SentinelEdge – Industrial Edge Gateway</h3>
+            <p>An industrial edge monitoring gateway built on a custom Yocto Linux distribution, combining industrial telemetry with native C++ AI anomaly detection.</p>
+            <ul className="feats">
+              <li><i><Ico n="check"/></i>Yocto Project (Scarthgap), OE-Core and KAS reproducible build</li>
+              <li><i><Ico n="check"/></i>Industrial telemetry pipeline and Modbus TCP acquisition</li>
+              <li><i><Ico n="check"/></i>Native C++ AI anomaly detection (Isolation Forest) &amp; Qt monitoring dashboard</li>
+            </ul>
+            <Arch k="sentinel" name="SentinelEdge"/>
+            <div className="tags"><span>Yocto Scarthgap</span><span>OE-Core</span><span>KAS</span><span>Modbus TCP</span><span>C / C++</span><span>Qt 6 / QML</span></div>
+            <div className="card-foot">
+              <a className="btn primary small" href={REPO_SENTINEL} target="_blank" rel="noopener"><Ico n="branch"/>View on GitHub<Ico n="ext"/></a>
+              <span className="repo">alasalem1/industrial-edge-gateway</span>
+            </div>
+          </div>
+        </Tilt>
+        <Tilt>
+          <div className="thumb" dangerouslySetInnerHTML={{ __html: f1Art + '<span class="lbl">Automotive Qt/QML</span>' }}></div>
+          <div className="card-body">
+            <h3>F1 Digital Racing Cluster</h3>
+            <p>A simulated automotive digital cockpit built with C++, Qt 6/QML, and Linux SocketCAN to visualize high-frequency racing telemetry in real time.</p>
+            <ul className="feats">
+              <li><i><Ico n="check"/></i>Real-time racing telemetry visualization over SocketCAN (vcan0)</li>
+              <li><i><Ico n="check"/></i>Digital instrument cluster in C++ and Qt/QML with RPM, gear and ERS gauges</li>
+              <li><i><Ico n="check"/></i>Linux-based deployment with independent C++ CAN telemetry simulator</li>
+            </ul>
+            <Arch k="f1" name="F1 Digital Racing Cluster"/>
+            <div className="tags"><span>C++</span><span>Qt 6 / QML</span><span>SocketCAN</span><span>Embedded Linux</span><span>Docker</span></div>
+            <div className="card-foot">
+              <a className="btn primary small" href={REPO_F1} target="_blank" rel="noopener"><Ico n="branch"/>View on GitHub<Ico n="ext"/></a>
+              <span className="repo">alasalem1/f1-digital-racing-cluster</span>
+            </div>
+          </div>
+        </Tilt>
+        <Tilt>
+          <div className="thumb" dangerouslySetInnerHTML={{ __html: autosimArt + '<span class="lbl">Automotive Simulation</span>' }}></div>
+          <div className="card-body">
+            <h3>AutoSim Studio – Virtual Automotive Engineering Platform</h3>
+            <p>A modular automotive simulation platform built with C++17 and Qt Quick 3D for virtual ECU development, CAN routing, and vehicle dynamics testing.</p>
+            <ul className="feats">
+              <li><i><Ico n="check"/></i>Virtual ECUs (ECM, TCM, BCM, ABS) and virtual CAN communication</li>
+              <li><i><Ico n="check"/></i>Vehicle lighting, powertrain, braking and ABS simulation</li>
+              <li><i><Ico n="check"/></i>Interactive 3D vehicle environment and driving scenarios in Qt Quick 3D</li>
+            </ul>
+            <Arch k="autosim" name="AutoSim Studio"/>
+            <div className="tags"><span>C++17</span><span>Qt Quick 3D</span><span>Qt 6 / QML</span><span>Virtual CAN</span><span>ECU / ABS</span></div>
+            <div className="card-foot">
+              <a className="btn primary small" href={REPO_AUTOSIM} target="_blank" rel="noopener"><Ico n="branch"/>View on GitHub<Ico n="ext"/></a>
+              <span className="repo">alasalem1/AutoSim-Studio</span>
+            </div>
+          </div>
+        </Tilt>
         <Tilt>
           <div className="thumb" dangerouslySetInnerHTML={{ __html: carArt + '<span class="lbl">auto-diag-linux</span>' }}></div>
           <div className="card-body">
@@ -323,7 +402,7 @@
         <div>
           <span className="eyebrow" style={{ fontSize: 20, color: 'var(--fg)' }}>About Me</span>
           <h2 style={{ marginTop: 6, color: 'var(--accent)' }}>I'm Ala Salem</h2>
-          <p>Embedded systems graduate from the Higher Institute of Computer Science and Multimedia of Gabès (ISIMG), passionate about Linux embedded systems, the Yocto Project and the Internet of Things. I build custom Linux images with BitBake and KAS and work with Git and Docker. Rigorous, motivated and curious.</p>
+          <p>Embedded systems graduate from the Higher Institute of Computer Science and Multimedia of Gabès (ISIMG) and currently an engineering student at Polytechnique Sousse, passionate about Linux embedded systems, the Yocto Project and the Internet of Things. I build custom Linux images with BitBake and KAS and work with Git and Docker. Rigorous, motivated and curious.</p>
           <ul className="checks">
             <li><i><Ico n="check"/></i>Embedded Linux Development</li>
             <li><i><Ico n="check"/></i>Yocto Project & BSP Engineering</li>
@@ -335,8 +414,8 @@
         <div className="portrait"><img src={PHOTO} alt="Portrait of Ala Salem" width="560" height="672"/></div>
       </section>
       <div className="facts rv">
-        <div><Ico n="pin"/><span>Gabès, Tunisia<small>Based in southern Tunisia</small></span></div>
-        <div><Ico n="cap"/><span>ISIMG Gabès<small>Embedded Systems and IoT, 2022 to 2026</small></span></div>
+        <div><Ico n="pin"/><span>Gabès &amp; Sousse, Tunisia<small>Based in Tunisia</small></span></div>
+        <div><Ico n="cap"/><span>Polytechnique Sousse<small>Engineering Student · ISIMG Gabès Graduate</small></span></div>
         <div><Ico n="layers"/><span>Yocto Project<small>Custom images, layers and CVE checks</small></span></div>
       </div>
     </div>);
@@ -352,6 +431,7 @@
         <div className="col">
           <h3><Ico n="cap"/>Education</h3>
           <div className="tline">
+            <div className="ti"><time>Present</time><b>Engineering Student</b><em>Ecole Polytechnique de Sousse</em><p>Sousse, Tunisia</p></div>
             <div className="ti"><time>09/2022 – 06/2026</time><b>Embedded Systems and Internet of Things</b><em>Higher Institute of Computer Science and Multimedia of Gabès</em><p>Gabès · Mention: Good</p></div>
             <div className="ti"><time>Baccalaureate</time><b>Mathematics</b><p>Gabès · Mention: Good</p></div>
           </div>
@@ -604,9 +684,15 @@
       case '': return [];
       case 'help': return L(SHELL_HELP.map(function (h) { return '  ' + h[0].padEnd(18) + h[1]; }));
       case 'whoami': return L(['Ala Salem, junior Embedded Linux / Yocto developer']);
-      case 'about': return L(['Embedded systems graduate from ISIMG Gabès (2026).', 'I build custom Linux images with BitBake and KAS, and I like working close to the kernel.', 'Interests: Linux, IoT, open source, secure OTA updates.']);
+      case 'about': return L(['Currently an engineering student at Polytechnique Sousse (ISIMG Gabès graduate, 2026).', 'I build custom Linux images with BitBake and KAS, and I like working close to the kernel.', 'Interests: Linux, IoT, open source, secure OTA updates.']);
       case 'skills': return L(['Build      Yocto Project, BitBake, KAS, Docker, Git', 'Languages  C, C++ (Qt 6), Python', 'Linux      kernel, device tree, systemd, RAUC OTA', 'Buses      SocketCAN, ISO-TP, UDS', 'Boards     Raspberry Pi, QEMU']);
-      case 'projects': return [{ t: '1. auto-diag-linux  ->  ' + REPO_AUTODIAG.replace('https://', ''), href: REPO_AUTODIAG }, { t: '2. Embedded Linux Platform  ->  ' + REPO_PLATFORM.replace('https://', ''), href: REPO_PLATFORM }];
+      case 'projects': return [
+        { t: '1. SentinelEdge – Industrial Edge Gateway  ->  ' + REPO_SENTINEL.replace('https://', ''), href: REPO_SENTINEL },
+        { t: '2. F1 Digital Racing Cluster  ->  ' + REPO_F1.replace('https://', ''), href: REPO_F1 },
+        { t: '3. AutoSim Studio  ->  ' + REPO_AUTOSIM.replace('https://', ''), href: REPO_AUTOSIM },
+        { t: '4. auto-diag-linux  ->  ' + REPO_AUTODIAG.replace('https://', ''), href: REPO_AUTODIAG },
+        { t: '5. Embedded Linux Platform  ->  ' + REPO_PLATFORM.replace('https://', ''), href: REPO_PLATFORM }
+      ];
       case 'uds': return L(['# example: DiagnosticSessionControl (service 0x10)', 'tester  ->  7E0#02 10 01', 'ecu     <-  7E8#06 50 01 00 32 01 F4', '# 0x50 = positive response, 0x01 = default session']);
       case 'neofetch': return L(['ala@portfolio', '-------------', 'OS         Portfolio OS (React 18 + Node.js)', 'Kernel     curious, always compiling', 'Shell      this one', 'Focus      Yocto, Linux kernel, IoT', 'Based in   Gabès, Tunisia', 'Status     open to opportunities']);
       case 'resume': case 'cv': api.cv(); return L(['Preparing Ala-Salem-CV.pdf ...']);
@@ -687,8 +773,12 @@
       ['Go to Resume', 'Section', 'arrow', function () { gotoSection('resume'); }],
       ['Go to Contact', 'Section', 'arrow', function () { gotoSection('contact'); }],
       ['Download CV (PDF)', 'Action', 'download', function () { downloadCV(); }],
+      ['Open SentinelEdge on GitHub', 'Project', 'ext', function () { window.open(REPO_SENTINEL, '_blank', 'noopener'); }],
+      ['Open F1 Digital Racing Cluster on GitHub', 'Project', 'ext', function () { window.open(REPO_F1, '_blank', 'noopener'); }],
+      ['Open AutoSim Studio on GitHub', 'Project', 'ext', function () { window.open(REPO_AUTOSIM, '_blank', 'noopener'); }],
       ['Open auto-diag-linux on GitHub', 'Project', 'ext', function () { window.open(REPO_AUTODIAG, '_blank', 'noopener'); }],
       ['Open Embedded Linux Platform on GitHub', 'Project', 'ext', function () { window.open(REPO_PLATFORM, '_blank', 'noopener'); }],
+      ['Open LinkedIn profile', 'Social', 'in', function () { window.open(LINKEDIN, '_blank', 'noopener'); }],
       ['Copy email address', 'Action', 'mail', function () { try { navigator.clipboard.writeText(EMAIL).catch(function () {}); } catch (e) {} }],
       ['Toggle light and dark theme', 'Action', 'moon', toggleTheme]
     ];
