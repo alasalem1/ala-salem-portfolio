@@ -2,6 +2,7 @@
   var useState = React.useState, useEffect = React.useEffect, useRef = React.useRef, useMemo = React.useMemo;
 
   var PHOTO = 'data:image/jpeg;base64,__PHOTO__';
+  var HERO_PHOTO = 'data:image/jpeg;base64,__HERO_PHOTO__';
   var CV_B64 = '__CVPDF__';
   var EMAIL = 'alasalem0@gmail.com', PHONE = '+216 23485998';
   var GITHUB = 'https://github.com/alasalem1';
@@ -183,7 +184,15 @@
             <div className="stat"><Ico n="bolt"/><div><b>2</b><span>Internships</span></div></div>
           </div>
         </div>
-        <div aria-hidden="true"></div>
+        <div className="hero-visual in" style={{ '--d': 2 }}>
+          <div className="hero-ring" aria-hidden="true"></div>
+          <div className="hero-frame">
+            <img src={HERO_PHOTO} alt="Ala Salem — Embedded Linux & Yocto Developer" width="720" height="788"/>
+            <span className="hero-scan" aria-hidden="true"></span>
+          </div>
+          <div className="hpill top"><i></i><span>LINUX · TUX</span></div>
+          <div className="hpill bot"><Ico n="chip"/><span>YOCTO · KAS · KERNEL</span></div>
+        </div>
       </div>
     </section>);
   }
@@ -300,6 +309,7 @@
         <h2>Turning Ideas into Real-World Solutions</h2>
         <a className="more" href={GITHUB} target="_blank" rel="noopener">View All Projects<Ico n="arrow"/></a>
       </div>
+      <p className="swipe-hint">Swipe to explore projects <Ico n="arrow"/></p>
       <div className="projects">
         <Tilt>
           <div className="thumb" dangerouslySetInnerHTML={{ __html: sentinelArt + '<span class="lbl">Embedded Linux / Yocto</span>' }}></div>
