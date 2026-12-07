@@ -858,8 +858,8 @@
       <Hero/>
       <Marquee/>
       <main id="main" tabIndex="-1" className="wrap stack">
-        <Skills/>
         <Projects/>
+        <Skills/>
         <About/>
         <Shell/>
         <Resume/>
